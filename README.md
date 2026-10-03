@@ -4,21 +4,21 @@ I build production APIs, data pipelines, queues, and operational systems with Ty
 
 My work includes a pricing platform spanning **15 states, 1,000+ locations, 175,000+ products, and 13M+ historical price points**, plus warehouse software in daily production since December 2024.
 
-**Open to Backend Engineer and backend-focused Software Engineer roles in South Florida or remote within the United States.**
+**Open to backend roles (remote, US) and to fixed-scope contract work. Five client reviews at [claygeo.dev](https://claygeo.dev).**
 
 [Email](mailto:claygeo6@gmail.com?subject=Backend%20engineering%20opportunity) · [Portfolio](https://claygeo.dev) · [LinkedIn](https://www.linkedin.com/in/claygeo/) · [X](https://x.com/deforestpeg)
 
 ## Selected backend work
 
-### [Competitive Intelligence Platform](https://github.com/claygeo/competitive-intel-platform) — production architecture case study
+### [Competitive Intelligence Platform](https://github.com/claygeo/competitive-intel-platform): production architecture case study
 
 The data pipeline behind competitive pricing at a multi-state retailer. BullMQ and Redis workers ingest and normalize 175,000+ products and 13M+ historical price points from 1,000+ locations into PostgreSQL, with OCR, deduplication, retries, and automated recovery. It replaced roughly two weeks of manual work per collection cycle and is used daily by the pricing team.
 
-### [Warehouse Labeling System](https://github.com/claygeo/warehouse-labeling-system) — production architecture case study
+### [Warehouse Labeling System](https://github.com/claygeo/warehouse-labeling-system): production architecture case study
 
 Browser-based warehouse software that converts inconsistent CSV and Excel exports into scannable Zebra thermal labels. Operators scan a barcode, resolve the product, assign a batch, and print product, date, allergen, and box data. A three-tier catalog cache keeps the workflow available through network drops. It has run in daily production since December 2024.
 
-### [Hyperliquid Trading Simulator](https://github.com/claygeo/hyperliquid-trading-sim) — live demo at [tradeterm.claygeo.dev](https://tradeterm.claygeo.dev)
+### [Hyperliquid Trading Simulator](https://github.com/claygeo/hyperliquid-trading-sim): live demo at [tradeterm.claygeo.dev](https://tradeterm.claygeo.dev)
 
 A Node.js/TypeScript paper-trading platform on real-time Hyperliquid price and L2 order-book streams: authenticated commands, account-first PostgreSQL transactions with server-only mutation authority, and an 83-assertion pgTAP suite run against real Postgres in CI.
 
