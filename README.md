@@ -2,7 +2,7 @@
 
 I build production APIs, data pipelines, queues, and operational systems with TypeScript/Node.js, Python, PostgreSQL, and Redis. I started in warehouse operations and learned to code by replacing slow, error-prone workflows with software people could use every day.
 
-My work includes the sign-in, payments, and usage-credit system behind an AI product (client work, hired twice), a pricing platform spanning **15 states, 1,000+ locations, 175,000+ products, and 13M+ historical price points**, and warehouse software in daily production since December 2024.
+My work includes the sign-in, payments, and usage-credit system behind an AI product (client work, hired twice), a pricing platform spanning **15 states, 1,000+ locations, 175,000+ products, and 13M+ historical price points**, and warehouse labeling software I built in July 2025 that the floor uses daily (144,000+ labels since tracking began in August 2026).
 
 **Open to backend roles (remote, US) and to fixed-scope contract work. Five client reviews at [claygeo.dev](https://claygeo.dev).**
 
@@ -20,7 +20,7 @@ The data pipeline behind competitive pricing at a multi-state retailer. BullMQ a
 
 ### [Warehouse Labeling System](https://github.com/claygeo/warehouse-labeling-system): production architecture case study
 
-Browser-based warehouse software that converts inconsistent CSV and Excel exports into scannable Zebra thermal labels. Operators scan a barcode, resolve the product, assign a batch, and print product, date, allergen, and box data. A three-tier catalog cache keeps the workflow available through network drops. It has run in daily production since December 2024.
+Browser-based warehouse software that converts inconsistent CSV and Excel exports into scannable Zebra thermal labels. Operators scan a barcode, resolve the product, assign a batch, and print product, date, allergen, and box data. A three-tier catalog cache keeps the workflow available through network drops. Built in July 2025 and in daily use since; 144,000+ labels generated since print tracking began in August 2026, about 2,400 on a working day.
 
 ### [sandwich-rs](https://github.com/claygeo/sandwich-rs)
 
