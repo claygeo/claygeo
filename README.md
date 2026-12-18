@@ -6,7 +6,7 @@ My work includes the sign-in, payments, and usage-credit system behind an AI pro
 
 **Open to software engineering roles, remote or in Miami, and to fixed-scope contract work. Six client reviews at [claygeo.dev](https://claygeo.dev).**
 
-[Email](mailto:claygeo6@gmail.com?subject=Hello) · [Portfolio](https://claygeo.dev) · [LinkedIn](https://www.linkedin.com/in/claygeo/) · [X](https://x.com/deforestpeg)
+[Email](mailto:claygeo6@gmail.com?subject=Hello) · [Portfolio](https://claygeo.dev) · [LinkedIn](https://www.linkedin.com/in/claygeo/) · [X](https://x.com/claygeodev)
 
 ## Selected work
 
